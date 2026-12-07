@@ -21360,7 +21360,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1151388028547126963, guid: 37bd36d1ce5742d4b9671ecef9876c59, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.55
+      value: 1.93
       objectReference: {fileID: 0}
     - target: {fileID: 1151388028547126963, guid: 37bd36d1ce5742d4b9671ecef9876c59, type: 3}
       propertyPath: m_ConstrainProportionsScale
